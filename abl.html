@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Academic Portal</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+body{
+    background:#eef2f7;
+}
+header{
+    background:#0f4c81;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+nav{
+    background:#08345a;
+    text-align:center;
+    padding:12px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+.profile{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px lightgray;
+}
+.profile img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+}
+.info h2{
+    color:#0f4c81;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 2px 8px lightgray;
+}
+.card h3{
+    color:#0f4c81;
+}
+.card p{
+    font-size:24px;
+    margin-top:10px;
+    font-weight:bold;
+}
+.section{
+    background:white;
+    margin-top:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px lightgray;
+}
+.section h2{
+    color:#0f4c81;
+    margin-bottom:15px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+th,td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+}
+th{
+    background:#0f4c81;
+    color:white;
+}
+ul{
+    padding-left:20px;
+}
+footer{
+    text-align:center;
+    background:#08345a;
+    color:white;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎓 Student Academic Portal</h1>
+    <p>Manage Academic Records and Performance</p>
+</header>
+
+<nav>
+    <a href="#">Dashboard</a>
+    <a href="#">Profile</a>
+    <a href="#">Attendance</a>
+    <a href="#">Results</a>
+    <a href="#">Assignments</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+<div class="profile">
+<img src="https://via.placeholder.com/120" alt="Student">
+<div class="info">
+<h2>Bharath </h2>
+<p><b>Roll No:</b> 23CSE101</p>
+<p><b>Department:</b> Computer Science Engineering</p>
+<p><b>Semester:</b> V</p>
+<p><b>Email:</b>swarooptalupula2009@gmail.com</p>
+</div>
+</div>
+
+<div class="cards">
+<div class="card">
+<h3>CGPA</h3>
+<p>8.9</p>
+</div>
+
+<div class="card">
+<h3>Attendance</h3>
+<p>92%</p>
+</div>
+<div class="card">
+<h3>Credits</h3>
+<p>24</p>
+</div>
+
+<div class="card">
+<h3>Assignments</h3>
+<p>18</p>
+</div>
+</div>
+
+<div class="section">
+<h2>Academic Results</h2>
+<table>
+<tr>
+<th>Subject</th>
+<th>Marks</th>
+<th>Grade</th>
+</tr>
+
+<tr>
+<td>Python</td>
+<td>95</td>
+<td>A+</td>
+</tr>
+
+<tr>
+<td>Java</td>
+<td>89</td>
+<td>A</td>
+</tr>
+
+<tr>
+<td>Web Technology</td>
+<td>92</td>
+<td>A+</td>
+</tr>
+
+<tr>
+<td>DBMS</td>
+<td>90</td>
+<td>A+</td>
+</tr>
+
+<tr>
+<td>Cloud Computing</td>
+<td>87</td>
+<td>A</td>
+</tr>
+</table>
+</div>
+
+<div class="section">
+<h2>Attendance Record</h2>
+<p>Total Classes Conducted : 120</p>
+<p>Classes Attended : 110</p>
+<p>Attendance Percentage : 92%</p>
+</div>
+
+<div class="section">
+<h2>Current Assignments</h2>
+<ul>
+<li>Python Mini Project Submission</li>
+<li>Web Technology Lab Record</li>
+<li>Cloud Computing Seminar Report</li>
+<li>Database Management Case Study</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Latest Announcements</h2>
+<ul>
+<li>Mid Semester Exams begin from 15 December.</li>
+<li>Hackathon registrations are open.</li>
+<li>Project reviews scheduled next week.</li>
+<li>Placement training starts from Monday.</li>
+</ul>
+</div>
+
+</div>
+<footer>
+    © 2026 Student Academic Portal | All Rights Reserved
+</footer>
+
+</body>
+</html>
